@@ -6,6 +6,7 @@ dependencies = [
     {path = "./skills/development/workflow/commit-work", type = "skill"},
     {path = "./skills/development/workflow/create-plan", type = "skill"},
     {path = "./skills/development/workflow/design-solution", type = "skill"},
+    {path = "./skills/development/workflow/empirical-critique", type = "skill"},
     {path = "./skills/development/codebase-maintenance/discover-codebase-enhancements", type = "skill"},
     {path = "./skills/development/codebase-maintenance/enhance-docs", type = "skill"},
     {path = "./skills/development/workflow/make-release", type = "skill"},
